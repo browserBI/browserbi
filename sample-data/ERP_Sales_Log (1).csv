@@ -1,0 +1,7 @@
+Transaction_ID,Invoice_Date,Customer_Name,Invoice_Amount
+INV-2001,2026-10-01,Northwind Traders Ltd,1500.00
+INV-2002,2026-10-04,Contoso Retail Solutions,2400.00
+INV-2003,2026-10-08,Fabrikam Industrial Supply,875.50
+INV-2004,2026-10-12,BlueYonder Logistics,3200.00
+INV-2005,2026-10-18,Apex Wholesale Co,1250.00
+INV-2006,2026-10-25,Meridian Office Systems,950.00

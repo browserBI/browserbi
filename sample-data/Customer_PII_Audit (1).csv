@@ -1,0 +1,5 @@
+Customer_ID,Full_Name,Email_Address,Phone_Number,SSN_Tax_ID,Credit_Card_No,Transaction_Amount
+CUST-101,Jordan Blake,jordan.blake@example.com,+1-555-019-2834,900-12-3456,4111-1111-1111-1111,$1,250.00
+CUST-102,Priya Nair,priya.nair@example.in,+91-90000-00001,ABCDE1234F,5500-0000-0000-0004,₹85,000.00
+CUST-103,Sam Carter,sam.carter@example.net,(555) 012-3456,900-45-6789,3782-822463-10005,$4,500.50
+CUST-104,Maya Patel,maya.patel@example.org,+44-20-7946-0001,900-78-9012,6011-0009-9013-9424,$320.00
