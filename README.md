@@ -10,12 +10,12 @@ Privacy-first, zero-backend browser utilities for financial auditing, ledger pre
 
 | Tool | What It Does | Link |
 | :--- | :--- | :--- |
-| **Reconciliation Engine** | Match ERP sales logs against bank or gateway payouts (PDF, CSV, Excel) in memory. Spot missing rows, amount gaps, and date differences. | [Open tool](https://browserbi.com/reconciliation-engine) |
-| **Bank Ledger Converter** | Convert bank CSV or PDF statements into a general ledger format with debits, credits, and running balances directly in your browser. | [Open tool](https://browserbi.com/bank-ledger-converter) |
-| **Data Masker (PII Redaction)** | Find and redact emails, cards, tax IDs, and IBANs in text, JSON, PDF, or Excel locally before sharing with vendors or LLMs. | [Open tool](https://browserbi.com/data-masker) |
-| **Invoice Reader (PDF & Image OCR)** | Extract invoice line items and totals from PDFs or images on your device and export clean CSV for ERP import. | [Open tool](https://browserbi.com/invoice-ocr) |
-| **JSON to Spreadsheet** | Flatten nested JSON payloads into clean CSV exports for Excel, Google Sheets, or data pipelines. | [Open tool](https://browserbi.com/json-to-human) |
-| **JWT Decoder** | Decode JWT headers and payloads locally for API debugging without sending tokens to a third-party server. | [Open tool](https://browserbi.com/jwt-decoder) |
+| **Reconciliation Engine** | Match ERP sales logs against bank or gateway payouts (PDF, CSV, Excel) in memory. Spot missing rows, amount gaps, and date differences. | [Open tool](https://browserbi.com/reconciliation-engine/) |
+| **Bank Ledger Converter** | Convert bank CSV or PDF statements into a general ledger format with debits, credits, and running balances directly in your browser. | [Open tool](https://browserbi.com/bank-ledger-converter/) |
+| **Data Masker (PII Redaction)** | Find and redact emails, cards, tax IDs, and IBANs in text, JSON, PDF, or Excel locally before sharing with vendors or LLMs. | [Open tool](https://browserbi.com/data-masker/) |
+| **Invoice Reader (PDF & Image OCR)** | Extract invoice line items and totals from PDFs or images on your device and export clean CSV for ERP import. | [Open tool](https://browserbi.com/invoice-ocr/) |
+| **JSON to Spreadsheet** | Flatten nested JSON payloads into clean CSV exports for Excel, Google Sheets, or data pipelines. | [Open tool](https://browserbi.com/json-to-human/) |
+| **JWT Decoder** | Decode JWT headers and payloads locally for API debugging without sending tokens to a third-party server. | [Open tool](https://browserbi.com/jwt-decoder/) |
 
 ## How It Works
 
